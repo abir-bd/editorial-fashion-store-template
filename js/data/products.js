@@ -16,6 +16,7 @@ window.PRODUCTS = [
     code: '0001.454',
     sizes: ['S', 'M', 'L', 'XL'],
     image: 'https://images.unsplash.com/photo-1551028719-00167b16eac5?w=900&q=80&auto=format&fit=crop',
+    heroImage: 'assets/products/windbreaker.png',
     alt: 'Y-3 military style windbreaker jacket',
     category: 'Outerwear',
     description: 'Military-inspired windbreaker with a hooded silhouette, matte finish and utility pockets. Water-resistant shell for city weather.'
@@ -32,6 +33,7 @@ window.PRODUCTS = [
     code: '0002.118',
     sizes: ['UK 8', 'UK 9', 'UK 10', 'UK 11'],
     image: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=900&q=80&auto=format&fit=crop',
+    heroImage: 'assets/products/sneaker.png',
     alt: 'Y-3 runner sneaker in red',
     category: 'Footwear',
     description: 'Runner sneaker with a sculpted sole and breathable knit upper. Built for all-day comfort with a bold editorial profile.'
@@ -48,6 +50,7 @@ window.PRODUCTS = [
     code: '0003.902',
     sizes: ['One Size'],
     image: 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=900&q=80&auto=format&fit=crop',
+    heroImage: 'assets/products/watch.png',
     alt: 'Y-3 chrono steel watch',
     category: 'Accessories',
     description: 'Chrono steel watch with a minimal dial and brushed metal strap. A quiet statement piece for everyday wear.'
@@ -64,6 +67,7 @@ window.PRODUCTS = [
     code: '0004.337',
     sizes: ['One Size'],
     image: 'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=900&q=80&auto=format&fit=crop',
+    heroImage: 'assets/products/backpack.png',
     alt: 'Y-3 utility backpack',
     category: 'Accessories',
     description: 'Utility backpack with padded laptop sleeve, water-repellent fabric and magnetic buckles.'
@@ -80,6 +84,7 @@ window.PRODUCTS = [
     code: '0005.764',
     sizes: ['One Size'],
     image: 'https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=900&q=80&auto=format&fit=crop',
+    heroImage: 'assets/products/cap.png',
     alt: 'Y-3 black logo cap',
     category: 'Accessories',
     description: 'Black logo cap in structured cotton twill with an adjustable strap.'

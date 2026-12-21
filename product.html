@@ -53,9 +53,18 @@
         <a class="cart-btn" href="cart.html" aria-label="View cart">
           CART <span class="cart-count">0</span>
         </a>
-      </div>
+        <button class="burger nav-burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><i></i><i></i><i></i></button>
+        </div>
     </div>
   </header>
+  <nav class="mobile-menu" id="mobileMenu" hidden aria-label="Mobile navigation">
+    <a href="index.html">HOME</a>
+    <a href="shop.html">SHOP</a>
+    <a href="wishlist.html">WISHLIST</a>
+    <a href="cart.html">CART</a>
+    <a href="orders.html">ORDERS</a>
+  </nav>
+
 
   <main class="page-wrap" id="main" tabindex="-1">
     <p class="breadcrumb" style="padding-top:28px"><a href="index.html">Home</a> / <a href="shop.html">Shop</a> / <span id="crumbName">Product</span></p>
@@ -164,5 +173,6 @@
   <script src="js/quick-view.js" defer></script>
   <script src="js/seo.js" defer></script>
   <script src="js/product.js" defer></script>
+  <script src="js/nav.js" defer></script>
 </body>
 </html>

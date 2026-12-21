@@ -57,9 +57,16 @@
         <a class="cart-btn" href="cart.html" aria-label="View cart" style="text-decoration:none">
           CART <span class="cart-count" id="cartCount">0</span>
         </a>
-        <button class="burger" type="button" aria-label="Open menu" aria-expanded="false"><i></i><i></i><i></i></button>
+        <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><i></i><i></i><i></i></button>
       </div>
     </header>
+  <nav class="mobile-menu" id="mobileMenu" hidden aria-label="Mobile navigation">
+    <a href="index.html">HOME</a>
+    <a href="shop.html">SHOP</a>
+    <a href="wishlist.html">WISHLIST</a>
+    <a href="cart.html">CART</a>
+    <a href="orders.html">ORDERS</a>
+  </nav>
 
     <p class="product-code" id="productCode" aria-hidden="true">0001.454</p>
 
@@ -76,7 +83,7 @@
     <p class="foot-note" aria-hidden="true"><b>+</b><br><span id="footNote">ADIDAS<br>WINDBREAKER —</span></p>
 
     <figure class="product" id="product">
-      <img id="productImg" src="" alt="" width="860" height="1147" fetchpriority="high" decoding="async">
+      <img id="productImg" src="assets/products/windbreaker.png" alt="Y-3 military style windbreaker jacket" width="860" height="1147" fetchpriority="high" decoding="async">
     </figure>
 
     <div class="vertical fade" id="vertical" aria-hidden="true">
@@ -110,5 +117,6 @@
   <script src="js/slider.js" defer></script>
   <script src="js/main.js" defer></script>
   <script src="js/seo.js" defer></script>
+  <script src="js/nav.js" defer></script>
 </body>
 </html>

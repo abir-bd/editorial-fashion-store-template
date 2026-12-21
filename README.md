@@ -1,4 +1,4 @@
-# Y-3 Store — Editorial E-commerce Template (v1.0.0)
+# Y-3 Store — Editorial E-commerce Template (v1.0.1)
 
 A production-ready, framework-free e-commerce front-end built with plain
 HTML, CSS and JavaScript. No build step, no dependencies — upload the
@@ -85,7 +85,8 @@ y3-store/
 - Add to cart with localStorage persistence, header cart count, toast feedback
 - SEO meta + Open Graph tags, SVG favicon
 - Accessibility: aria labels, visible focus, alt text, reduced-motion support
-- Fully responsive: mobile stacks black top / white bottom
+- Fully responsive (360–1440px verified, mobile menu on every page):
+  mobile stacks black top / white bottom
 - Shop page: 8 products, category filter, live search, price/name sort,
   empty state, deep links (shop.html?category=Footwear)
 - Product page: gallery with thumbnails, required size selector with

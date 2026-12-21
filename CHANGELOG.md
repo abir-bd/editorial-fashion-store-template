@@ -1,5 +1,19 @@
 # Changelog
 
+## v1.0.1 — 2026-12-21
+
+- Home hero images are now local transparent PNG cutouts
+  (`assets/products/*.png`, `heroImage` field in product data),
+  shown with `object-fit: contain` + drop shadow over the
+  black/white split — no more rectangular photos on the home page
+- Full responsive pass on all 8 pages (360–1440px, zero horizontal
+  overflow): mobile hamburger menu on every page (`js/nav.js`),
+  2-column shop grid on phones, product/cart/checkout stacking,
+  tap-friendly buttons, 16px form inputs (no iOS zoom),
+  hero copy/image/vertical label no longer overlap on mobile
+- Home header nav uses difference blend so links stay readable
+  over both the black and white halves
+
 ## v1.0.0 — 2026-12-21
 
 First production-ready release.

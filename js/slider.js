@@ -25,7 +25,8 @@
     $('vSub').textContent = p.sub;
     $('footNote').innerHTML = p.foot;
     var img = $('productImg');
-    img.src = window.imgUrl(p.image, 900);
+    // Home hero uses local transparent PNG cutouts; fall back to photo if missing.
+    img.src = p.heroImage || window.imgUrl(p.image, 900);
     img.alt = p.alt || p.sub;
 
     Array.prototype.forEach.call($('dots').children, function (dot, n) {
