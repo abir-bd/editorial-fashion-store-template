@@ -1,0 +1,73 @@
+/* Page layout: split stage, header, copy block, product, vertical label, rail */
+
+.stage {
+  position: relative;
+  width: min(1280px, 100%);
+  height: min(760px, 92vh);
+  min-height: 560px;
+  overflow: hidden;
+  background: linear-gradient(to right, var(--black) 0 var(--split), var(--white) var(--split) 100%);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.25);
+}
+
+/* Thin vertical column lines */
+.cols {
+  position: absolute; inset: 0;
+  display: grid; grid-template-columns: repeat(7, 1fr);
+  pointer-events: none;
+}
+.cols span { border-left: 1px solid var(--line); }
+.cols span:first-child { border-left: none; }
+
+/* Header */
+.site-header {
+  position: absolute; top: 0; left: 0; right: 0; z-index: 5;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 34px 48px;
+}
+.main-nav { display: flex; gap: 56px; margin-left: auto; margin-right: 56px; }
+.header-actions { display: flex; align-items: center; gap: 28px; }
+
+/* Left copy */
+.copy { position: absolute; left: 9%; top: 34%; z-index: 4; color: #fff; max-width: 360px; }
+.product-code {
+  position: absolute; left: 33%; top: 27%; z-index: 3;
+  color: #ddd; font-size: 12px; letter-spacing: 0.45em;
+}
+.foot-note {
+  position: absolute; left: 9%; bottom: 9%; z-index: 4;
+  color: #fff; font-size: 12px; letter-spacing: 0.35em; line-height: 2;
+}
+.foot-note b { font-size: 20px; letter-spacing: 0; }
+
+/* Product image crossing the split */
+.product {
+  position: absolute; left: 50%; top: 50%; z-index: 3;
+  transform: translate(-46%, -50%);
+  width: min(430px, 38vw); aspect-ratio: 3 / 4;
+  overflow: hidden;
+}
+.product img {
+  width: 100%; height: 100%; object-fit: cover; display: block;
+  filter: grayscale(35%) contrast(1.05);
+  transition: opacity 0.45s ease, transform 0.6s var(--ease);
+}
+.product.switching img { opacity: 0; transform: translateX(40px) scale(1.03); }
+
+/* Right vertical label */
+.vertical {
+  position: absolute; right: 15%; top: 50%; z-index: 4;
+  transform: translateY(-50%);
+  display: flex; align-items: center; gap: 22px;
+}
+.arrows { position: absolute; right: 15%; bottom: 11%; z-index: 5; display: flex; gap: 26px; }
+
+/* Far-right rail */
+.rail {
+  position: absolute; right: 0; top: 0; bottom: 0; z-index: 4;
+  width: 110px; border-left: 1px solid var(--line);
+  display: flex; flex-direction: column; align-items: center;
+  padding-top: 150px; gap: 44px;
+}
+.nums { display: flex; flex-direction: column; gap: 16px; margin-top: 26px; }
+.rail-end { margin-top: auto; padding-bottom: 34px; font-size: 18px; letter-spacing: 4px; }

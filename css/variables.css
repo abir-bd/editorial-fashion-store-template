@@ -1,0 +1,12 @@
+/* Design tokens — change brand colours/fonts here only. */
+:root {
+  --black: #0a0a0a;
+  --white: #f7f7f5;
+  --gray: #b9b9b4; /* on black only (10:1); never on white */
+  --gray-on-light: #595959; /* 7:1 on white, WCAG AA */
+  --line: rgba(128, 128, 128, 0.28);
+  --split: 52%; /* where black meets white */
+  --font-display: 'Archivo', Helvetica, Arial, sans-serif;
+  --font-body: 'Inter', Helvetica, Arial, sans-serif;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}

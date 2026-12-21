@@ -1,0 +1,98 @@
+/* Reusable components: logo, nav, buttons, dots, numbers, toast */
+
+.logo {
+  width: 46px; height: 46px; border: 2px solid #fff; border-radius: 50%;
+  color: #fff; display: grid; place-items: center;
+  font-family: var(--font-display); font-weight: 800; font-size: 20px;
+  text-decoration: none;
+}
+
+.main-nav a {
+  color: #111; text-decoration: none;
+  font-size: 13px; font-weight: 600; letter-spacing: 0.14em;
+}
+.main-nav a:hover { text-decoration: underline; text-underline-offset: 6px; }
+
+.cart-btn {
+  background: none; border: none; cursor: pointer;
+  font-size: 13px; font-weight: 700; letter-spacing: 0.14em; color: #111;
+  display: flex; align-items: center; gap: 8px;
+}
+.cart-count {
+  background: #111; color: #fff; border-radius: 999px;
+  min-width: 22px; height: 22px; padding: 0 6px;
+  display: inline-grid; place-items: center; font-size: 12px;
+}
+
+.burger { background: none; border: none; cursor: pointer; display: flex; flex-direction: column; gap: 5px; padding: 6px; }
+.burger i { display: block; width: 26px; height: 2px; background: #111; }
+.burger i:nth-child(2) { width: 18px; }
+
+/* Copy block */
+.brand { font-size: clamp(16px, 1.6vw, 22px); font-weight: 500; }
+.title {
+  font-family: var(--font-display); font-weight: 900;
+  font-size: clamp(64px, 8vw, 118px); line-height: 0.95;
+  margin: 6px 0 18px;
+}
+.dots { display: flex; gap: 12px; margin-bottom: 34px; }
+.dots button {
+  width: 9px; height: 9px; border-radius: 50%; border: none;
+  background: #555; cursor: pointer; padding: 0;
+}
+.dots button.active { background: #fff; }
+
+.price-row { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+.price { font-family: var(--font-display); font-size: 26px; font-weight: 800; }
+.cta {
+  background: #fff; color: #000; border: none; cursor: pointer;
+  padding: 14px 30px; font-weight: 700; font-size: 13px; letter-spacing: 0.12em;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+.cta:hover { background: #000; color: #fff; outline: 1px solid #fff; }
+
+/* Vertical label */
+.v-name {
+  writing-mode: vertical-rl;
+  font-family: var(--font-display); font-weight: 900;
+  font-size: clamp(30px, 3.4vw, 46px); letter-spacing: 0.06em; color: #111;
+}
+.v-sub {
+  writing-mode: vertical-rl;
+  font-size: clamp(15px, 1.7vw, 22px); font-weight: 600;
+  letter-spacing: 0.18em; color: #111;
+}
+.v-bar { width: 2px; height: 190px; background: #111; }
+.v-plus { font-size: 34px; font-weight: 300; align-self: flex-start; }
+
+/* Arrows */
+.arrow {
+  background: none; border: none; cursor: pointer;
+  font-size: 30px; line-height: 1; color: #111; padding: 6px;
+  transition: transform 0.2s ease;
+}
+.arrow:hover { transform: scale(1.25); }
+.arrow.prev { color: var(--gray-on-light); }
+
+/* Rail */
+.rail a {
+  writing-mode: vertical-rl; color: #111; text-decoration: none;
+  font-size: 12px; font-weight: 600; letter-spacing: 0.3em;
+}
+.rail a:hover { text-decoration: underline; text-underline-offset: 6px; }
+.nums button {
+  background: none; border: none; cursor: pointer;
+  font-family: var(--font-display); font-weight: 800; font-size: 15px;
+  color: var(--gray-on-light); padding: 2px 6px;
+}
+.nums button.active { color: #111; }
+
+/* Toast */
+.toast {
+  position: fixed; left: 50%; bottom: 28px; z-index: 50;
+  transform: translate(-50%, 20px); opacity: 0; pointer-events: none;
+  background: #111; color: #fff; padding: 14px 22px;
+  font-size: 14px; font-weight: 600; letter-spacing: 0.02em;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+.toast.show { opacity: 1; transform: translate(-50%, 0); }

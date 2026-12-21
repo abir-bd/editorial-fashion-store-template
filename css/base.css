@@ -1,0 +1,44 @@
+/* Base reset and page shell */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: var(--font-body);
+  background: #e9e9e6;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  color: var(--black);
+}
+
+img { max-width: 100%; }
+button { font-family: inherit; }
+a { color: inherit; }
+
+/* Visible keyboard focus everywhere */
+:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+.fade { transition: opacity 0.3s ease, transform 0.3s ease; }
+.fade.out { opacity: 0; transform: translateY(10px); }
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}
+
+/* Skip to content (keyboard / screen reader) */
+.skip-link {
+  position: absolute; left: 16px; top: -60px; z-index: 100;
+  background: #111; color: #fff; padding: 12px 20px;
+  font-weight: 700; font-size: 14px; text-decoration: none;
+  transition: top 0.2s ease;
+}
+.skip-link:focus { top: 16px; }
+.noscript-note {
+  position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 100;
+  background: #111; color: #fff; padding: 16px 20px; line-height: 1.6;
+}
+img { height: auto; }

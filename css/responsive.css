@@ -1,0 +1,33 @@
+/* Responsive rules — tablet and mobile stacking */
+
+@media (max-width: 1024px) {
+  .main-nav { gap: 32px; margin-right: 32px; }
+  .vertical { right: 13%; }
+  .arrows { right: 13%; }
+}
+
+@media (max-width: 820px) {
+  body { padding: 0; }
+  .stage {
+    height: 100dvh; min-height: 0;
+    background: linear-gradient(to bottom, var(--black) 0 46%, var(--white) 46% 100%);
+  }
+  .site-header { padding: 22px; }
+  .main-nav { display: none; }
+  .cart-btn { color: #fff; }
+  .cart-count { background: #fff; color: #111; }
+  .burger i { background: #fff; }
+
+  .copy { left: 8%; top: 12%; }
+  .title { font-size: clamp(52px, 16vw, 84px); }
+  .product-code, .foot-note, .rail { display: none; }
+
+  .product {
+    left: 50%; top: 54%;
+    transform: translate(-50%, -50%);
+    width: min(320px, 72vw);
+  }
+  .vertical { right: 6%; top: auto; bottom: 14%; transform: none; }
+  .v-bar { height: 90px; }
+  .arrows { right: 8%; bottom: 6%; }
+}

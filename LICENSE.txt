@@ -1,0 +1,42 @@
+REGULAR LICENSE — TEMPLATE TEXT
+===============================
+NOTE: This is a template licence text provided as a starting point.
+Review and adapt it (ideally with legal advice) before selling.
+It is not legal advice.
+
+1. GRANT
+   The purchaser ("Licensee") is granted a non-exclusive,
+   non-transferable licence to use this template ("Item") in ONE
+   end product (one website / one domain) for themselves or for
+   one client.
+
+2. PERMITTED USE
+   - Use the Item to build one live website.
+   - Modify the Item's code, design and content for that website.
+   - Use it for a commercial website that sells the Licensee's
+     own products or services.
+
+3. NOT PERMITTED
+   - Redistribute, resell, sublicense, share or give away the Item
+     itself (modified or not), including as a template, theme,
+     starter kit or downloadable file.
+   - Use the Item in more than one end product without purchasing
+     an additional licence for each additional end product.
+   - Claim the Item, or its design/code, as your own creation for
+     resale purposes.
+   - Use the demo brand names, logos or photos included with the
+     Item. Demo content (brand names such as Y-3/Adidas and demo
+     photographs) is placeholder only and is NOT licensed to you;
+     replace it with your own brand and images before launch.
+
+4. OWNERSHIP
+   The Item remains the intellectual property of its author.
+   This licence grants usage rights only, not ownership.
+
+5. SUPPORT & UPDATES
+   Support and updates, if any, are as described on the sales page
+   at the time of purchase.
+
+6. WARRANTY
+   The Item is provided "as is", without warranty of any kind.
+   The author is not liable for damages arising from its use.

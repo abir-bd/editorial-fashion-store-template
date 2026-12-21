@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Y-3 Store — Editorial Fashion</title>
+  <meta name="description" content="Y-3 Store: editorial fashion pieces — windbreakers, sneakers, watches and accessories with a bold black and white identity.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Y-3 Store — Editorial Fashion">
+  <meta property="og:description" content="Y-3 Store: editorial fashion pieces — windbreakers, sneakers, watches and accessories with a bold black and white identity.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=1200&q=80&auto=format&fit=crop">
+  <meta name="theme-color" content="#0a0a0a">
+  <!-- SEO: replace example.com with your real domain everywhere (canonical, OG, sitemap, robots) -->
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://example.com/">
+  <meta property="og:url" content="https://example.com/">
+  <meta property="og:site_name" content="Y-3 Store">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Y-3 Store — Editorial Fashion">
+  <meta name="twitter:description" content="Y-3 Store: editorial fashion pieces — windbreakers, sneakers, watches and accessories with a bold black and white identity.">
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=1200&q=80&auto=format&fit=crop">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Styles: order matters (tokens -> base -> layout -> components -> responsive) -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/features.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebSite","name":"Y-3 Store","url":"https://example.com/","potentialAction":{"@type":"SearchAction","target":"https://example.com/shop.html?search={search_term_string}","query-input":"required name=search_term_string"}}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#stage">Skip to content</a>
+  <main class="stage" id="stage" tabindex="-1">
+    <div class="cols" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+
+    <header class="site-header">
+      <a class="logo" href="index.html" aria-label="Y-3 Store home">N</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html" aria-current="page">HOME</a>
+        <a href="shop.html">SHOP</a>
+        <a href="wishlist.html">WISHLIST</a>
+        <a href="cart.html">CART</a>
+      </nav>
+      <div class="header-actions">
+        <a class="wishlist-btn" href="wishlist.html" aria-label="View wishlist" style="text-decoration:none">
+          WISHLIST <span class="wishlist-count">0</span>
+        </a>
+        <a class="cart-btn" href="cart.html" aria-label="View cart" style="text-decoration:none">
+          CART <span class="cart-count" id="cartCount">0</span>
+        </a>
+        <button class="burger" type="button" aria-label="Open menu" aria-expanded="false"><i></i><i></i><i></i></button>
+      </div>
+    </header>
+
+    <p class="product-code" id="productCode" aria-hidden="true">0001.454</p>
+
+    <section class="copy fade" id="copy" aria-live="polite">
+      <p class="brand" id="brand">Yohji Yamamoto</p>
+      <h1 class="title" id="title">Y-3</h1>
+      <div class="dots" id="dots" aria-label="Choose product"></div>
+      <div class="price-row">
+        <p class="price" id="price">$420</p>
+        <button class="cta" id="buyBtn" type="button">ADD TO CART</button>
+      </div>
+    </section>
+
+    <p class="foot-note" aria-hidden="true"><b>+</b><br><span id="footNote">ADIDAS<br>WINDBREAKER —</span></p>
+
+    <figure class="product" id="product">
+      <img id="productImg" src="" alt="" width="860" height="1147" fetchpriority="high" decoding="async">
+    </figure>
+
+    <div class="vertical fade" id="vertical" aria-hidden="true">
+      <span class="v-sub" id="vSub">MILITARY STYLE WINDBREAKER</span>
+      <span class="v-name" id="vName">ADIDAS</span>
+      <span class="v-bar"></span>
+      <span class="v-plus">+</span>
+    </div>
+
+    <div class="arrows">
+      <button class="arrow prev" id="prevBtn" type="button" aria-label="Previous product">&#10094;</button>
+      <button class="arrow" id="nextBtn" type="button" aria-label="Next product">&#10095;</button>
+    </div>
+
+    <aside class="rail" aria-label="Secondary navigation">
+      <a href="shop.html">STORE</a>
+      <a href="shop.html">COLLECTION</a>
+      <div class="nums" id="nums" aria-label="Product numbers"></div>
+      <div class="rail-end" aria-hidden="true">•●•</div>
+    </aside>
+  </main>
+
+  <noscript><p class="noscript-note">This store needs JavaScript for the cart, wishlist and checkout. Please enable JavaScript to shop.</p></noscript>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Scripts: data first, then features, then init. No build step. -->
+  <script src="js/data/products.js" defer></script>
+  <script src="js/storage.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/wishlist.js" defer></script>
+  <script src="js/slider.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/seo.js" defer></script>
+</body>
+</html>

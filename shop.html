@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop — Y-3 Store</title>
+  <meta name="description" content="Shop the full Y-3 Store collection: outerwear, footwear and accessories. Filter by category, search and sort.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Shop — Y-3 Store">
+  <meta property="og:description" content="Shop the full Y-3 Store collection: outerwear, footwear and accessories. Filter by category, search and sort.">
+  <meta name="theme-color" content="#0a0a0a">
+  <!-- SEO: replace example.com with your real domain everywhere (canonical, OG, sitemap, robots) -->
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://example.com/shop.html">
+  <meta property="og:url" content="https://example.com/shop.html">
+  <meta property="og:site_name" content="Y-3 Store">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=1200&q=80&auto=format&fit=crop">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Shop — Y-3 Store">
+  <meta name="twitter:description" content="Shop the full Y-3 Store collection: outerwear, footwear and accessories. Filter by category, search and sort.">
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=1200&q=80&auto=format&fit=crop">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Styles: tokens -> base -> layout -> components -> pages -> responsive -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/features.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="page-header">
+    <div class="page-wrap">
+      <a class="logo" href="index.html" aria-label="Y-3 Store home">N</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">HOME</a>
+        <a href="shop.html" aria-current="page">SHOP</a>
+        <a href="wishlist.html">WISHLIST</a>
+        <a href="cart.html">CART</a>
+      </nav>
+      <div class="header-actions">
+        <a class="wishlist-btn" href="wishlist.html" aria-label="View wishlist">
+          WISHLIST <span class="wishlist-count">0</span>
+        </a>
+        <a class="cart-btn" href="cart.html" aria-label="View cart">
+          CART <span class="cart-count">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-wrap" id="main" tabindex="-1">
+    <section class="page-hero">
+      <p class="kicker">THE COLLECTION</p>
+      <h1>Shop</h1>
+      <p class="breadcrumb"><a href="index.html">Home</a> / Shop</p>
+    </section>
+
+    <div class="toolbar">
+      <div class="filters" id="categoryFilters" role="group" aria-label="Filter by category"></div>
+      <div class="toolbar-controls">
+        <label class="visually-hidden" for="searchInput">Search products</label>
+        <input class="search-box" id="searchInput" type="search" placeholder="Search products…" autocomplete="off">
+        <label class="visually-hidden" for="sortSelect">Sort products</label>
+        <select class="sort-select" id="sortSelect">
+          <option value="featured">Sort: Featured</option>
+          <option value="price-asc">Price: Low to High</option>
+          <option value="price-desc">Price: High to Low</option>
+          <option value="name-asc">Name: A to Z</option>
+        </select>
+      </div>
+    </div>
+
+    <p class="result-count" id="resultCount" aria-live="polite"></p>
+    <section class="grid" id="productGrid" aria-label="Products"></section>
+    <div class="empty" id="shopEmpty" hidden>
+      <h2>No products found</h2>
+      <p>Try a different search or category.</p>
+      <button class="btn" id="clearFilters" type="button">CLEAR FILTERS</button>
+    </div>
+
+    <section class="recent-section" id="recentSection" aria-label="Recently viewed products" hidden>
+      <h2>Recently viewed</h2>
+      <div class="grid" id="recentGrid"></div>
+    </section>
+  </main>
+  <footer class="page-footer">
+    <div class="page-wrap">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">Y-3 STORE</p>
+          <p class="footer-note">Editorial fashion pieces with a bold black and white identity. Demo template — replace with your own brand story.</p>
+        </div>
+        <div class="footer-links">
+          <div>
+            <h3>SHOP</h3>
+            <ul>
+              <li><a href="shop.html">All products</a></li>
+              <li><a href="shop.html?category=Outerwear">Outerwear</a></li>
+              <li><a href="shop.html?category=Footwear">Footwear</a></li>
+              <li><a href="shop.html?category=Accessories">Accessories</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>HELP</h3>
+            <ul>
+              <li><a href="cart.html">Your cart</a></li>
+              <li><a href="checkout.html">Checkout</a></li>
+              <li><a href="wishlist.html">Wishlist</a></li>
+              <li><a href="orders.html">Your orders</a></li>
+              <li><a href="index.html">Home</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Y-3 Store. Demo template.</span>
+        <span>Free shipping on orders over $500</span>
+      </div>
+    </div>
+  </footer>
+
+  <noscript><p class="noscript-note">This store needs JavaScript for the cart, wishlist and checkout. Please enable JavaScript to shop.</p></noscript>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Scripts: data first, then cart, then page logic. No build step. -->
+  <script src="js/data/products.js" defer></script>
+  <script src="js/storage.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/wishlist.js" defer></script>
+  <script src="js/recent.js" defer></script>
+  <script src="js/cards.js" defer></script>
+  <script src="js/quick-view.js" defer></script>
+  <script src="js/shop.js" defer></script>
+  <script src="js/seo.js" defer></script>
+</body>
+</html>

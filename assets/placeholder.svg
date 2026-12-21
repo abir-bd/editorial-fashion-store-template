@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <rect width="600" height="800" fill="#eeeeea"/>
+  <circle cx="300" cy="360" r="70" fill="none" stroke="#111111" stroke-width="4"/>
+  <text x="300" y="388" font-family="Archivo, Arial, sans-serif" font-size="72" font-weight="800" fill="#111111" text-anchor="middle">N</text>
+  <text x="300" y="500" font-family="Arial, sans-serif" font-size="22" letter-spacing="4" fill="#595959" text-anchor="middle">IMAGE UNAVAILABLE</text>
+</svg>
