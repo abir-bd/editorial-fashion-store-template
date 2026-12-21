@@ -2,12 +2,12 @@
 
 .stage {
   position: relative;
-  width: min(1280px, 100%);
-  height: min(760px, 92vh);
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
   min-height: 560px;
   overflow: hidden;
   background: linear-gradient(to right, var(--black) 0 var(--split), var(--white) var(--split) 100%);
-  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.25);
 }
 
 /* Thin vertical column lines */
@@ -44,7 +44,7 @@
 .product {
   position: absolute; left: 50%; top: 50%; z-index: 3;
   transform: translate(-46%, -50%);
-  width: min(430px, 38vw); aspect-ratio: 3 / 4;
+  width: min(540px, 38vw, 68vh); aspect-ratio: 3 / 4;
   overflow: hidden;
 }
 .product img {
